@@ -1,0 +1,20 @@
+{
+  "name": "hit-zero",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A 3D Christmas forest runner about helping Tavi get home.",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "node build.cjs",
+    "build:player": "node build.cjs && node -e \"require('node:fs').copyFileSync('dist/index.html','index.html')\"",
+    "test": "node build.cjs && node qa/verify.mjs && node qa/challenges.mjs && node qa/root-timing.mjs && node qa/handcraft.mjs && node qa/showtime.mjs && node qa/christmas.mjs && node qa/tavi-story.mjs"
+  },
+  "dependencies": {
+    "@fontsource/lilita-one": "^5.3.1",
+    "@fontsource/nunito": "^5.3.1",
+    "esbuild": "^0.25.11",
+    "three": "^0.180.0"
+  }
+}
